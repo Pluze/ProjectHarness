@@ -18,9 +18,9 @@ Decide common rules once. Confirm consumer differences separately. Inaccessible 
 
 Include a short user-choice instruction in the target's own agent entry. Adapt this example to the local workflow and repository language.
 
-> Verify existing decisions at their source, including scope and revocation after a handoff. If the user explicitly delegated a specific choice, explain your selection within those bounds. Keep adjacent choices separate. When technology or design remains open, proactively give the user feasible options, pros and cons for each, and your provisional recommendation with reasons. Ask which option to use and await the choice before implementing that part. Continue independent work. Refer to the decision in our existing records. A choice does not grant release or spending authority.
+> Verify existing decisions at their source, including scope and revocation after a handoff. For an explicit decision or category grant, verify the current source, eligible maintainer, units, constraints, duration and later amendments. Select and explain within those bounds only. Stop on expiry or withdrawal. Never infer renewed authority from prior work. Keep adjacent choices separate. When technology or design remains open, proactively give the user feasible options, pros and cons for each, and your provisional recommendation with reasons. Ask which option to use and await the choice before implementing that part. Continue independent work. Refer to the decision in our existing records. A choice does not grant release or spending authority.
 
-Verify that the next agent asks about an open choice, acts within a specific delegation and stops on revocation. A reference to an inaccessible external handbook will not suffice. For each recurrent task give a real location, command or manual step, expected signal, recovery and stopping point.
+Verify that the next agent asks about an open choice, applies a valid grant without reasking and stops on revocation. When a standing grant changes, update its existing authority within scope or flag the stale instruction to its owner before handoff. A reference to an inaccessible external handbook will not suffice. For each recurrent task give a real location, command or manual step, expected signal, recovery and stopping point.
 
 | User intent | First evidence | Endpoint |
 | --- | --- | --- |

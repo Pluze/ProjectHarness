@@ -4,17 +4,26 @@ Apply this procedure whenever a choice arises, including during planning, review
 
 ## Identify a real choice
 
-First inspect instructions, accepted decisions, contracts, manifests and actual constraints. Distinguish three situations.
+First inspect instructions, accepted decisions, contracts, manifests and actual constraints. Check for an applicable decision or grant before treating a choice as open.
 
 | Situation | Action |
 | --- | --- |
 | The user already chose, or a binding target rule determines the answer | Cite the applicable source and scope, then carry it out within authorization. If the request contradicts the rule, surface the conflict. |
+| The user expressly delegated this decision or its category | Verify the grant below. Choose and explain within its current bounds. |
 | A technology or design choice remains open | Ask the user now, even if the change seems cheap, local, reversible or conventional. |
 | No choice is being made | Continue routine mechanics such as locating a test, following the established formatter, inspecting a diff or reproducing an authorized failure. |
 
 Examples of choices include language, framework, dependency, storage, service, hosting, build platform, public or private API shape, composition versus inheritance, state model, concurrency, cache identity, interaction flow, visual layout, data meaning, precision, failure semantics, migration and release policy. Selecting a new test framework is a choice. Running the target's established test command is routine.
 
-An observed implementation is evidence of practice, not necessarily an approved policy for new work. Check the decision's owner, source, scope, version and continued applicability. A decision in one repository cannot silently authorize a different project. If the user specifically delegates a particular choice, verify the bounds, state your selection and reasons, and stay inside them. General phrases such as "go ahead" on the overall task do not resolve an unanswered question with several alternatives.
+An observed implementation is evidence of practice, not necessarily an approved policy for new work. Check the decision's owner, source, scope, version and continued applicability. A decision in one repository cannot silently authorize a different project. General phrases such as "go ahead" on the overall task do not resolve an unanswered question with several alternatives.
+
+## Apply a standing delegation
+
+Only the user can grant discretion over a decision or category. Verify the original answer or current approved policy. Establish who may act, in which project and units, on which recurring decisions, under which constraints and for how long. A grant may be limited to this task or explicitly continue until withdrawn. Do not turn a single choice or an ambiguous "use your judgment" into a standing grant.
+
+For each use, check that the whole change fits, including cumulative cost and downstream effects. Explain the choice and its basis once for related work. A new session or maintainer must recheck the source and later amendments before relying on it. A summary can point to authority but cannot renew or extend it. If evidence is missing or ambiguous, ask only about that boundary. Apply partial withdrawals immediately, stop affected work and review dependent decisions. Preserve unrelated authority and previously accepted results unless separately changed.
+
+For example, an owner allows all maintainers to choose private search algorithms for one offline tool until withdrawn, with no new dependencies and a fixed memory ceiling. A qualifying implementation can proceed. A new service, a changed result order or application to another tool requires a decision. A later restriction on indexing leaves other permitted algorithms available. No design delegation authorizes publication, external access or spending.
 
 ## Ask in the user's language
 
@@ -33,7 +42,7 @@ Do not treat elapsed time, an interface default or silence as an answer. Clarify
 
 Use the target's existing issue, specification, decision record or authorized conversation. Reference the actual selection, owner, scope and rationale. Keep only durable outcomes in permanent project records. Never require a new file format. A change in facts that invalidates a choice reopens that specific decision and dependent evidence. On resumption recheck the source and any revocation. User selection does not grant permission to publish, spend money or send data.
 
-**Transfer test.** A fresh agent asked to add offline storage must offer options and stop before choosing. Asked to run the already selected reader test, it should proceed without asking what framework to use.
+**Transfer test.** A fresh agent asked to add offline storage without a grant or prior selection must offer options and stop before choosing. Asked to run the already selected reader test, it should proceed without asking what framework to use.
 
 ## When assumptions break
 
