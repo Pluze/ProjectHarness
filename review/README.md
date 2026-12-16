@@ -30,7 +30,7 @@ While D1 is open the dependent requirement can use this form.
 {"id":"R1","candidate":"batch-7","outcome":"Recover a draft","domains":["05"],"choices":["D1"],"status":"unverified","next":"Wait for the editor to select a store"}
 ```
 
-After checking the answer, set status to chosen and add selection, source, authority and scope to D1. For example, use `"selection":"database", "source":"Editor decision D1", "authority":"user", "scope":{"project":"Pilot","unit":"Editor","bounds":"one writer"}`. Authority is user, binding for a controlling rule, or delegated for a specifically delegated selection. Check the delegation and its limits at the source.
+After checking the answer, set status to chosen and add selection, source, authority and scope to D1. For example, use `"selection":"database", "source":"Editor decision D1", "authority":"user", "scope":{"project":"Pilot","unit":"Editor","bounds":"one writer"}`. Authority is user, binding for a controlling rule, or delegated for a specifically delegated selection. For a delegated selection, cite its original grant and describe the applicable category, actor, limits and duration in scope.bounds. Recheck later amendments independently. A row is evidence of one use and cannot grant authority to future agents.
 
 A choice can name prerequisites with `"depends_on":["D1"]`. Link the final choice to its requirement. A loop or a chosen descendant of an unresolved decision is invalid. On revocation remove the active selection, reopen affected descendants and mark their claims unverified. Keep the original decision history in its existing location. Reconcile external dependencies at the source before claiming local authority. The tool only compares declared relationships within one record.
 
