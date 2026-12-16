@@ -1,0 +1,13 @@
+# 04 Meaning, data and presentation
+
+**Investigate.** Pick a statement or value that changes a user's decision. Trace its source, permitted use, exclusions, units, clock, missing data, defaults, classification, ordering, ties, rounding, thresholds, uncertainty and downstream branches. Follow saved values through presentation, export and reimport. A display change can alter interpretation.
+
+**Decide.** Separate preserving a result from intentionally changing it. Keep baseline evidence and an independent expectation. Where sources disagree, present alternatives and ask the user. Two 29-minute entries can yield zero whole hours if rounded separately or one if rounded together to the nearest hour. Confirm the independent unit, precision, rounding step, tie rule and historic interpretation. Unknown duration is not zero. Derive tolerances from input precision, measurement and consumer needs. Verify threshold branches even within tolerance. Use repeatable conditions and predeclared statistical properties for stochastic work.
+
+**Implement.** Use minimal synthetic inputs, hand calculations, conservation relationships, independent standards or authorized references. Name constants by meaning and keep rationale nearby. Reject invalid domains. Preserve types, dimensions, identifiers, metadata, errors and units. Remove retired dependencies after replacement evidence is secured.
+
+For reports, inspect the original editable project and authoritative data before revising. Distinguish observations, estimates, models and hypothetical cases. Retain pairing, grouping, calibration, exclusions and uncertainty. Check axes, baselines, legends, counts and claims. Render one representative panel at its destination size before producing a collection. Preserve comparisons on style edits and protect embedded data in editable files.
+
+**Verify.** Test both sides of a boundary and the boundary itself. Compare numerically wrong but visually similar examples and correct numbers with wrong units. Reopen final artifacts independently, including promised editable forms. Inspect actual placement and readability. Numerical accuracy and visual fidelity are separate claims. Real-world suitability needs qualified judgment.
+
+For predictions or variable outputs, trace dataset rights, selection, split boundaries, leakage, model and prompt identity, sampling and downstream decisions. Compare to a simple accepted baseline on held-out cases and affected subgroups. Include rare costly errors, missing information, drift and refusal or escalation. Decide acceptable uncertainty with the user before seeing results. Recheck after data or provider changes. A model grading its own output cannot establish correctness alone.

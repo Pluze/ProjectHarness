@@ -1,0 +1,13 @@
+# 09 Knowledge, compatibility and migration
+
+**Investigate.** Trace reader entry points, actual released behavior, current source, public help, older files, automation and current artifacts. Find the authoritative identity and real consumers of each versioned unit.
+
+**Decide.** Keep four distinct fact owners. Current manuals and public reference own supported behavior. Decision history owns rationale, tradeoffs, net effects, limits and supersession. Release notes describe one delivered version and user action. Reviews and tasks hold validation, hashes, approvals and execution details. Do not turn rejected drafts, conversations or temporary names into product history. Ask about unresolved compatibility, version or retention policy.
+
+**Implement.**
+
+- Route by reader intent. Include prerequisites, shortest success, verification, recovery and limits. Development material explains boundaries and maintenance. Reference agrees with declarations. New entries need discovery and navigation. Retire old routes, links and indexes with obsolete content. Generate from one authority. Document shared defaults once and local differences locally. Explain no reader impact in the review when appropriate.
+- Inventory the net contract delta from the accepted baseline. Under semantic versioning consider breaking changes, compatible additions and corrections separately. Record a single direct transition to the final version. Use stable semantic implementation names. Keep version meaning in metadata, requirements, compatibility branches and release records. Other projects can identify dated snapshots or deployment builds. Align locks, consumers, old inputs, tests, manuals and distribution metadata. One cross-unit decision deserves one rationale. Preserve accepted identities and link superseding decisions. Reconcile after replay.
+- Maintain a temporary ledger only during active migration. Include old promise, destination, owner, live consumers, read/write windows, evidence, recovery and exit. Prove historical reading and recovery before switching consumers. Confirm authorization and a tested fallback before irreversible writes. Retire transitional code, fixtures and the ledger when the final obligation closes. Keep permanent support terms in current guidance.
+
+**Verify.** Run the shortest documented example in authorized isolation. Compare public defaults and declarations. Rebuild and inspect full output, navigation, references, search and private content exclusions. Use disposable copies to try a changed default, missing entry, forgotten dependency range and prior file. Check that an actual mechanism or named reviewer detects each relevant difference.
