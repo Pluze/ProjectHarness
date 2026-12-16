@@ -30,3 +30,7 @@ For routine work, give the agent the entry and access to the target. Let it foll
 - [Optional record checks](review/README.md), [blind trials](review/trials.md) and [pilot results](review/evidence.md) cover evaluation and its limits.
 
 Success means a new agent can work from the target alone, find its obligations, consult the user on open choices, detect a bad change and stop at the authorized point. Passing this library's checks cannot establish that outcome for a target.
+
+## License
+
+ProjectHarness is licensed under the [MIT License](LICENSE).
