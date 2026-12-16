@@ -1,3 +1,5 @@
+<img src="assets/projectharness.svg" width="44" height="44" alt="">
+
 # ProjectHarness
 
 Hand this library to an agent that has never seen your project. It teaches the agent how to recover existing obligations, explain engineering choices to you, and put checks and working instructions into your project. It works from Markdown alone. It has no required runtime, project template or hosted service.
